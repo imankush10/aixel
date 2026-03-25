@@ -24,3 +24,56 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Custom Handsontable Dark Mode Overrides */
+#hot-app .ht_master .wtHolder,
+#hot-app .handsontable {
+  background-color: #111827 !important;
+  color: #f3f4f6 !important;
+}
+#hot-app .ht_clone_top, 
+#hot-app .ht_clone_left, 
+#hot-app .ht_clone_top_left_corner,
+#hot-app .ht_clone_bottom,
+#hot-app .ht_clone_bottom_left_corner {
+  background-color: #1f2937 !important;
+}
+#hot-app .handsontable th {
+  background-color: #1f2937 !important; 
+  color: #e5e7eb !important; 
+  border-color: #374151 !important;
+}
+#hot-app .handsontable td {
+  background-color: #111827 !important; 
+  color: #f3f4f6 !important; 
+  border-color: #374151 !important;
+}
+#hot-app .handsontable tr:first-child th, 
+#hot-app .handsontable tr:first-child td {
+  border-top-color: #374151 !important;
+}
+#hot-app .handsontable tr:last-child th, 
+#hot-app .handsontable tr:last-child td {
+  border-bottom-color: #374151 !important;
+}
+#hot-app .handsontable .wtBorder.current {
+  background-color: #10b981 !important;
+}
+#hot-app .handsontableInput {
+  color: #f3f4f6 !important;
+  background-color: #1f2937 !important;
+  border-color: #10b981 !important;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.4) !important;
+}
+#hot-app .handsontable .htDimmed {
+  color: #9ca3af !important;
+}
+
+/* Hide scrollbars in Handsontable */
+#hot-app .wtHolder::-webkit-scrollbar {
+  display: none;
+}
+#hot-app .wtHolder {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
